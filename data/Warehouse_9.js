@@ -1,0 +1,1 @@
+var json_Warehouse_9 = {"type":"FeatureCollection","name":"Warehouse_9","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1"},"geometry":{"type":"Point","coordinates":[107.069792703071613,-6.978592147606236]}}]}
